@@ -1,4 +1,4 @@
-# Hi, I'm Umar . Tasiu
+# Hi, I'm Umar Tasiu
 
 I'm a student learning **Artificial Intelligence**, focused on how **AI and renewable energy** can help solve everyday problems in **Northern Nigeria**—especially around **security, healthcare, farming, and education**.
 
